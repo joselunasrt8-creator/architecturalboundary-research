@@ -108,6 +108,31 @@ remains `INSTRUMENT_SPECIFICATION_REVISION_REQUIRED`. The
 blocked Issue #84 package remains `BLOCKED` / `NOT_REACHED`; no substantive
 rerun is authorized.
 
+## Evidence Status and Current Limits
+
+Architectural Boundary Research is an empirical investigation environment with preregistered protocols, observation and derivation records, measurement artifacts, comparative datasets, analyses, retained classifications, cohort conclusions, and publication materials. Its lifecycle deliberately separates observation, derivation, measurement, analysis, and decision.
+
+The completed B2 lifecycle has a canonical cohort outcome of **indeterminate**. Completion of the lifecycle and publication-readiness review does not strengthen that outcome or authorize formalization.
+
+The repository's current Reference Execution v1.0 readiness records remain **blocked**. The candidate instrument and readiness overlays did not establish the required qualified independent review and exemplar evidence; the superseding freeze determination remains INSTRUMENT_SPECIFICATION_REVISION_REQUIRED. The earlier rehearsal is explicitly not a pilot or reference execution, and its transfer outcome was not reached.
+
+### What this supports
+
+- The repository has a structured, traceable empirical research lifecycle and concrete retained artifacts.
+- B2 produced a completed evidence and analysis chain with an indeterminate cohort conclusion.
+- Instrument candidates, freeze records, readiness reviews, and blockers are explicitly recorded rather than silently treated as successful execution.
+
+### What remains unestablished
+
+- A positive or negative generalizable cohort conclusion where the retained outcome is indeterminate.
+- A frozen, implementation-ready Reference Execution v1.0 instrument under the stated readiness criteria.
+- Cross-domain transfer or universal architectural invariants from the current cohort.
+- Formalization authority or implementation authority arising merely from empirical artifacts or publication readiness.
+
+### Next validation boundary
+
+Resolve the documented instrument specification, independent-review, calibration, and exemplar-evidence blockers through the repository's governed readiness process. Any subsequent execution must use its own valid preregistration and frozen instrument. Preserve indeterminate, blocked, and not-reached outcomes as such; do not reinterpret lifecycle completion as a positive research result.
+
 ## Repository Organization
 
 | Path | Purpose |
